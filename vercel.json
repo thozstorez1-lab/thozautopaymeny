@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/backend/:path*",
+      "destination": "http://159.89.195.239:2008/api/:path*"
+    }
+  ]
+}
